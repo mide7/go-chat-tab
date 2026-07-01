@@ -1,0 +1,78 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build output
+bin/
+dist/
+out/
+
+# Test binary, built with `go test -c`
+*.test
+
+# Test cache
+*.testcache
+
+# Coverage output
+*.out
+coverage.html
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Dependency vendor directory (remove if you vendor dependencies)
+# vendor/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Air live reload (https://github.com/air-verse/air)
+tmp/
+.air.toml
+
+# Delve debugger
+debug
+__debug_bin*
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Logs
+*.log
+logs/
+
+# Certificates and secrets
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Upload directories
+uploads/
+storage/
